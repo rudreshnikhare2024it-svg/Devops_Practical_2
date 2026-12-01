@@ -1,1 +1,2 @@
 This connect with local repo, push, clone and pull
+New changes from cloned repository
